@@ -116,6 +116,7 @@ soupsieve==4.1.4
 stack-data==0.6.3
 starlette==1.10.0
 streamlit==1.68.0
+streamlit-folium==0.28.1
 terminado==0.18.1
 threadpoolctl==3.8.0
 tinycss2==1.5.1

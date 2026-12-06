@@ -66,7 +66,7 @@ def compute_score(prob, rain_3d, forecast_3d):
 def get_risk(lat, lon):
     vals = get_rainfall(lat, lon)
     if vals is None:
-        return {"error": "Rainfall data kidaikkala"}
+        return {"error": "Rainfall data unavailable"}
     past = vals[:8]                 # 7 past days + today
     forecast_3d = sum(vals[7:10])   # today + next 2 days
 
